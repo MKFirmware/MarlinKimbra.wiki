@@ -16,18 +16,16 @@ It supports a huge number of features, such as:
 * Deployment of sensors for bed probing
 * Manually, or by Servo, or other programmable mechanisms
 * [[Bed Auto Leveling]] -- Compensation for Un-level Beds
-* [[Mesh Bed Leveling]]
 * [[Manual Bed Leveling]]
 * [[Firmware Retraction]]
 * [[Thermal Runaway Protection]]
 * [[EEPROM]] save and restore
 * Thermistors and thermocouples
 * [[LCD Controllers]] and [[SD cards]]
-* [[Delta_Kinematics|Delta]], [[SCARA_Kinematics|SCARA]], and [[Cartesian_Kinematics|Cartesian]] kinematics
+* [[Delta_Kinematics|Delta]], [[SCARA_Kinematics|SCARA]], [[CoreXY|Core]], [[CoreXZ|Core]] and [[Cartesian_Kinematics|Cartesian]] kinematics
 * USB communication
 * A rich dialect of [[G-Code in Marlin|G-Code]]
 * Up to 4 extruders
+* Multiextruder system MKR4, NPr2, DONDOLO.
+* Single nozzle for Flux capacitor or Diamond Hotend.
 * Several [[Supported Hardware|specific boards]]
-
-
-Continue to [[Essential Resources|Essential Resources]].
